@@ -1,5 +1,8 @@
+"""Fetch and print the Coinbase currency list."""
+
+import json
+
 import requests
-import json 
 
 
 try:
@@ -9,7 +12,3 @@ try:
     print(json.dumps(data, indent=2))
 except requests.exceptions.RequestException as e:
     print(f"Request failed: {e}")
-
-
-
-
